@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="/RoundIcon.png" type="image/png">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+    <title> AURA | Tier Prices</title>
+</head>
+<body>
+
+    <script></script>
+    <header>
+        <div><h1><img class="aura-logo" src="pictures/ColorIcon.png" style="vertical-align: middle;" alt=""> Choose your Aura Tier</h1></div>
+    </header>
+
+    <main>
+        <div class="table-wrapper">
+            <table class="aura-table">
+                <thead>
+                <tr>
+                    <th scope="col">Tier</th>
+                    <th scope="col" class="hidden-table">Voting Power</th>
+                    <th scope="col">Market Fee Share</th>
+                    <th scope="col">Stake Requirement</th>
+                    <th scope="col">Price in ALPH</th>
+                    <th scope="col">Price in USD</th>
+                </tr>
+                </thead>
+                <tbody>
+                <tr class="degen-color">
+                    <th scope="row">Degenerate</th>
+                    <td class="hidden-table">30 votes</td>
+                    <td>30%</td>
+                    <td>1,000,000 AURA</td>
+                    <td><span id="degenAlphOutput">Loading...</span></td>
+                    <td><span id="degenUsdOutput">Loading...</span></td>
+                </tr>
+                <tr>
+                    <th scope="row">Diamond</th>
+                    <td class="hidden-table">22 votes</td>
+                    <td>22%</td>
+                    <td>833,333 AURA</td>
+                    <td><span id="diamondAlphOutput">Loading...</span></td>
+                    <td><span id="diamondUsdOutput">Loading...</span></td>
+                </tr>
+                <tr>
+                    <th scope="row">Platinum</th>
+                    <td class="hidden-table">16 votes</td>
+                    <td>16%</td>
+                    <td>666,667 AURA</td>
+                    <td><span id="platinumAlphOutput">Loading...</span></td>
+                    <td><span id="platinumUsdOutput">Loading...</span></td>
+                </tr>
+                <tr>
+                    <th scope="row">Gold</th>
+                    <td class="hidden-table">11 votes</td>
+                    <td>11%</td>
+                    <td>500,000 AURA</td>
+                    <td><span id="goldAlphOutput">Loading...</span></td>
+                    <td><span id="goldUsdOutput">Loading...</span></td>
+                </tr>
+                <tr>
+                    <th scope="row">Silver</th>
+                    <td class="hidden-table">7 votes</td>
+                    <td>7%</td>
+                    <td>333,333 AURA</td>
+                    <td><span id="silverAlphOutput">Loading...</span></td>
+                    <td><span id="silverUsdOutput">Loading...</span></td>
+                </tr>
+                <tr>
+                    <th scope="row">Bronze</th>
+                    <td class="hidden-table">3 votes</td>
+                    <td>3%</td>
+                    <td>166,667 AURA</td>
+                    <td><span id="bronzeAlphOutput">Loading...</span></td>
+                    <td><span id="bronzeUsdOutput">Loading...</span></td>
+                </tr>
+                <tr>
+                    <th scope="row">Iron</th>
+                    <td class="hidden-table">1 vote</td>
+                    <td>1%</td>
+                    <td>60,000 AURA</td>
+                    <td><span id="ironAlphOutput">Loading...</span></td>
+                    <td><span id="ironUsdOutput">Loading...</span></td>
+                </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="info">
+            <div class="get-aura-label label"><h3>Get $AURA on</h3></div>
+            <div class="ex">
+                <a href="https://elexium.finance/swap?tokenA=tgx7VNFoP9DJiFMFgXXtafQZkUvyEdDHT9ryamHJYrjq&tokenB=ywWQo64HBSMXcv3XBLrm8WjY2Co43BpYJPB3YoSDd4xX" target="_blank">
+                    <div class="box-elexium-logo"><img class="elexium-logo" src="pictures/ElexiumLogo.svg" alt=""></div>
+                </a>
+            </div>
+                
+
+            <div class="learn-more-label label"><h3 class="h3">Join Aura</h3></div>
+            <div class="about-alph text text2">
+                <p class="gradient-text animated-gradient"><a href="https://testnet.aurabets.io/" target="_blank">Try Testnet</a></p>
+                <p><a href="https://auradocs.gitbook.io/docs/" target="_blank">Documentation</a></p>
+                <p><a href="https://t.me/AuraMarkets" target="_blank">Telegram Chat</a></p>
+            </div>
+
+            
+
+            <div class="prices-label label"><h3 class="h3">Prices</h3></div>
+            <div class="coin-price text">
+                <p><img src="pictures/5.1.png" style="vertical-align: middle;" class="token" alt=""> ALPH: <span id="alphPriceOutput">Loading...</span></p>
+                <p><img src="pictures/ColorIcon.png" style="vertical-align: middle;" class="token" alt=""> AURA: <span id="auraPriceOutput">Loading...</span></p>
+            </div>
+            <a class="cg-link" href="https://www.coingecko.com/" target="_blank"><p class="provided">data provided by <img class="coingecko-logo" style="vertical-align: middle;" src="pictures/CGAPI-Lockup.svg" alt=""></p></a>
+            
+
+
+
+            
+        </div>
+
+
+    
+    </main>
+
+    <footer>
+        <p>Created by <a href="https://x.com/iWalkingCat" target="_blank">TheWalkingCat</a></p>
+        <p>Support (ALPH): 169Au4ZhjtujRWPn4PoLXs2qVYWZ8tdnDBXHGUMaLf783</p>
+    </footer>
+
+    <script type="module" src="./javascript/script.js"></script>
+</body>
+</html>
